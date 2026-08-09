@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- AI-generated: The viewport meta tag tells mobile browsers to scale the page to the device width -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Week 1 Day 4</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!--
+    AI-generated: Two hidden checkboxes live outside the page wrapper so CSS can use
+    the :checked sibling selector to change the theme and reveal the mobile menu.
+    This keeps both features working without JavaScript.
+  -->
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" />
+
+  <div class="page">
+    <!-- Sticky navigation bar -->
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="nav-brand">
+        <a href="#about">My Portfolio</a>
+      </div>
+
+      <!--
+        AI-generated: A hidden checkbox controls the mobile hamburger menu.
+        The label is the visible hamburger icon; the menu opens when it is checked.
+      -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" />
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!--
+        AI-generated: The label for the theme toggle sits in the navbar top-right.
+        Clicking it toggles the hidden checkbox, which switches the CSS colour variables.
+      -->
+      <label for="theme-toggle" class="theme-switch" aria-label="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-icon light">☀️</span>
+      </label>
+    </nav>
+
+    <main>
+      <!-- About section -->
+      <section id="about" class="section about">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-text">
+              <h1>Hi, I'm Raphael</h1>
+              <p>
+                I'm learning to build beautiful, responsive websites. This portfolio
+                showcases my progress in HTML, CSS, and JavaScript as I work toward
+                becoming a professional web developer.
+              </p>
+              <a href="#projects" class="btn">See my work</a>
+            </div>
+            <div class="about-visual" aria-hidden="true">
+              <div class="avatar">RK</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills section with animated progress bars -->
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2>My Skills</h2>
+
+          <div class="skills-grid">
+            <!-- Technical skills category -->
+            <div class="skill-category">
+              <h3>Technical Skills</h3>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>HTML</span>
+                  <span>90%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill html" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>CSS</span>
+                  <span>75%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill css" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>JavaScript</span>
+                  <span>20%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill javascript" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>Git</span>
+                  <span>40%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill git" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Soft skills category -->
+            <div class="skill-category">
+              <h3>Soft Skills</h3>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>Communication</span>
+                  <span>85%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill communication" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>Problem Solving</span>
+                  <span>70%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill problem-solving" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>Teamwork</span>
+                  <span>80%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill teamwork" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-label">
+                  <span>Time Management</span>
+                  <span>65%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill time-management" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects section -->
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2>Projects</h2>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-image" aria-hidden="true">Project 1</div>
+              <h3>Personal Portfolio</h3>
+              <p>
+                A responsive portfolio website built with HTML and CSS, featuring
+                smooth scrolling and a dark/light theme toggle.
+              </p>
+              <a href="#" class="project-link">View project</a>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image" aria-hidden="true">Project 2</div>
+              <h3>Landing Page</h3>
+              <p>
+                A product landing page with call-to-action buttons, responsive layout,
+                and accessibility-focused markup.
+              </p>
+              <a href="#" class="project-link">View project</a>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image" aria-hidden="true">Project 3</div>
+              <h3>Coming Soon</h3>
+              <p>
+                A future project that will use JavaScript to add interactivity and
+                dynamic content to a web application.
+              </p>
+              <a href="#" class="project-link">View project</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Contact Me</h2>
+          <p class="contact-intro">
+            Have a question or want to work together? Send me a message.
+          </p>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Raphael. Built for Week 1 Day 4.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- AI-generated: A small script handles the contact form so it does not really submit anywhere.
+       It shows a friendly message instead and resets the form. -->
+  <script src="script.js"></script>
+</body>
+</html>
