@@ -47,15 +47,4 @@ week-1-day-4-assignment/
 2. Double-click `index.html` or open it with a live server extension (e.g., VS Code Live Server).
 3. Open Chrome DevTools and test the responsive layouts at 320px, 768px, and 1024px.
 
-## Submission Checklist
 
-- [ ] Repository pushed to GitHub as `week-1-day-4-assignment`.
-- [ ] Live site deployed to GitHub Pages.
-- [ ] Repository link shared on Discord `#assignments`.
-- [ ] Live URL shared on Discord `#assignments`.
-- [ ] README includes desktop, tablet, and mobile screenshots.
-
-## Notes
-
-- AI-generated comments are included above key sections of HTML, CSS, and JavaScript to explain what each part does, as required by the assignment.
-- The contact form does not send data to a real server; it shows a local thank-you message and resets the fields.
