@@ -4,10 +4,8 @@ A personal portfolio built with plain HTML, CSS, and a tiny bit of JavaScript. I
 
 ## Live Demo
 
-- **GitHub Repository:** https://github.com/YOUR_USERNAME/week-1-day-4-assignment
-- **GitHub Pages URL:** https://YOUR_USERNAME.github.io/week-1-day-4-assignment
-
-> Replace `YOUR_USERNAME` with your actual GitHub username after publishing.
+- **GitHub Repository:** https://github.com/ralph4112/week-1-day-4-assignment
+- **GitHub Pages URL:** https://ralph4112.github.io/week-1-day-4-assignment
 
 ## Screenshots
 
